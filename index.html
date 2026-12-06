@@ -1,687 +1,1284 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ahmed Elsheikh - Prospective PhD Researcher in Applied AI, Software Systems, and Digital Transformation" />
-  <title>Ahmed Elsheikh | Research Profile</title>
-  <style>
-    :root {
-      --bg: #f4f7fb;
-      --surface: #ffffff;
-      --surface-2: #eef3fa;
-      --text: #1b2a3a;
-      --muted: #5a6a7a;
-      --primary: #1f5fa8;
-      --primary-2: #2a74c9;
-      --accent: #4f8dd8;
-      --border: #d8e2ef;
-      --shadow: 0 8px 30px rgba(20, 40, 70, 0.08);
-      --radius: 14px;
-    }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    [data-theme="dark"] {
-      --bg: #0f1722;
-      --surface: #172232;
-      --surface-2: #1d2c40;
-      --text: #e7eff9;
-      --muted: #9fb2c8;
-      --primary: #76aef2;
-      --primary-2: #9bc4fa;
-      --accent: #62a0e8;
-      --border: #2c3f56;
-      --shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-    }
+  <meta name="description" content="Ahmed Elsheikh - Prospective PhD Researcher in Applied AI, Software Systems, Enterprise Architecture and Digital Transformation.">
 
-    * {
-      box-sizing: border-box;
-    }
+  <meta name="author" content="Ahmed Elsheikh">
 
-    html {
-      scroll-behavior: smooth;
-    }
+  <title>Ahmed Elsheikh | Academic & Professional Profile</title>
 
-    body {
-      margin: 0;
-      font-family: "Inter", "Segoe UI", Arial, sans-serif;
-      background: linear-gradient(180deg, var(--bg) 0%, var(--surface-2) 100%);
-      color: var(--text);
-      line-height: 1.6;
-    }
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    a {
-      color: var(--primary);
-      text-decoration: none;
-    }
-
-    a:hover,
-    a:focus-visible {
-      text-decoration: underline;
-    }
-
-    .container {
-      width: min(1100px, 92%);
-      margin: 0 auto;
-    }
-
-    .top-nav {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      backdrop-filter: blur(8px);
-      background: color-mix(in srgb, var(--surface) 85%, transparent);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 0.75rem 0;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      align-items: center;
-    }
-
-    .nav-links a,
-    .toggle-btn {
-      border: 1px solid transparent;
-      padding: 0.45rem 0.7rem;
-      border-radius: 999px;
-      color: var(--text);
-      font-size: 0.9rem;
-      transition: background 0.2s ease, border-color 0.2s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible,
-    .toggle-btn:hover,
-    .toggle-btn:focus-visible {
-      background: var(--surface-2);
-      border-color: var(--border);
-      text-decoration: none;
-    }
-
-    .toggle-btn {
-      background: var(--surface);
-      cursor: pointer;
-    }
-
-    header.hero {
-      padding: 3.5rem 0 2rem;
-    }
-
-    .hero-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: calc(var(--radius) + 4px);
-      box-shadow: var(--shadow);
-      padding: 2rem;
-      display: grid;
-      gap: 1rem;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(1.8rem, 3.6vw, 2.8rem);
-      line-height: 1.2;
-    }
-
-    .subtitle {
-      margin: 0;
-      color: var(--muted);
-      font-size: clamp(1rem, 2.3vw, 1.2rem);
-      font-weight: 500;
-    }
-
-    .contact-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.8rem 1.2rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      color: var(--muted);
-    }
-
-    .icon-links {
-      display: flex;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-    }
-
-    .icon-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.45rem 0.8rem;
-      font-weight: 600;
-    }
-
-    main {
-      padding-bottom: 2.5rem;
-    }
-
-    section {
-      margin: 1rem 0 1.2rem;
-    }
-
-    .section-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 1.25rem;
-    }
-
-    h2 {
-      margin-top: 0;
-      font-size: clamp(1.2rem, 2.5vw, 1.6rem);
-    }
-
-    h3 {
-      margin: 0 0 0.25rem;
-      font-size: 1rem;
-    }
-
-    p {
-      margin: 0.45rem 0;
-    }
-
-    .chip-list,
-    .item-list {
-      margin: 0.7rem 0 0;
-      padding-left: 1.2rem;
-    }
-
-    .chip-list li,
-    .item-list li {
-      margin: 0.25rem 0;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 0.9rem;
-    }
-
-    .card {
-      grid-column: span 12;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-    }
-
-    .card:hover,
-    .card:focus-within {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-      box-shadow: 0 12px 26px rgba(20, 40, 70, 0.16);
-    }
-
-    .card small {
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    details {
-      margin-top: 0.8rem;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 0.65rem 0.8rem;
-      background: var(--surface-2);
-    }
-
-    summary {
-      cursor: pointer;
-      font-weight: 700;
-      list-style: none;
-    }
-
-    summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .skill-grid {
-      display: grid;
-      gap: 0.9rem;
-      margin-top: 0.6rem;
-    }
-
-    .skill {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 0.85rem;
-    }
-
-    .skill-head {
-      display: flex;
-      justify-content: space-between;
-      gap: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 0.35rem;
-    }
-
-    .bar {
-      width: 100%;
-      height: 10px;
-      border-radius: 999px;
-      overflow: hidden;
-      background: color-mix(in srgb, var(--primary) 18%, var(--surface));
-      border: 1px solid var(--border);
-    }
-
-    .bar > span {
-      display: block;
-      width: 0;
-      height: 100%;
-      background: linear-gradient(90deg, var(--primary), var(--primary-2));
-      transition: width 1s ease;
-    }
-
-    .contact-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 0.8rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--text);
-      padding: 0.6rem 0.95rem;
-      font-weight: 600;
-    }
-
-    .btn.primary {
-      border-color: var(--primary);
-      background: linear-gradient(90deg, var(--primary), var(--primary-2));
-      color: #fff;
-    }
-
-    footer {
-      padding: 1.2rem 0 2rem;
-      color: var(--muted);
-      text-align: center;
-      font-size: 0.92rem;
-    }
-
-    @media (min-width: 700px) {
-      .card.span-6 {
-        grid-column: span 6;
-      }
-
-      .section-card {
-        padding: 1.4rem;
-      }
-
-      details {
-        padding: 0.85rem 1rem;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .nav-links {
-        gap: 0.2rem;
-      }
-
-      .nav-links a,
-      .toggle-btn {
-        padding: 0.4rem 0.55rem;
-        font-size: 0.82rem;
-      }
-
-      .hero-card {
-        padding: 1.3rem;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      .card,
-      .bar > span,
-      .nav-links a,
-      .toggle-btn {
-        transition-duration: 0.01ms;
-      }
-    }
-  </style>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 </head>
+
 <body>
-  <nav class="top-nav" aria-label="Primary">
-    <div class="container nav-inner">
-      <div class="brand">Ahmed Elsheikh</div>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#research-interests">Research Interests</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#research">Research</a>
-        <a href="#volunteering">Volunteering</a>
-        <a href="#languages">Languages</a>
-        <a href="#contact">Contact</a>
-        <button class="toggle-btn" id="themeToggle" type="button" aria-label="Toggle light and dark mode">🌙</button>
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#home">
+      Ahmed Elsheikh
+    </a>
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavigation">
+
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#interests">Research Interests</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#research">Research & Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#service">Engagement</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-secondary btn-sm"
+                  id="themeToggle"
+                  type="button"
+                  aria-label="Toggle colour theme">
+            <i class="bi bi-moon-stars" id="themeIcon"></i>
+          </button>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- =====================================================
+     PROFILE HEADER
+===================================================== -->
+
+<header id="home" class="container py-5">
+
+  <div class="row align-items-center g-4">
+
+    <div class="col-lg-9">
+
+      <p class="text-primary fw-semibold mb-2">
+        ACADEMIC & PROFESSIONAL PROFILE
+      </p>
+
+      <h1 class="display-5 fw-bold mb-3">
+        Ahmed Elsheikh
+      </h1>
+
+      <h2 class="h4 fw-normal text-body-secondary mb-3">
+        Prospective PhD Researcher |
+        Applied AI | Software Systems | Digital Transformation
+      </h2>
+
+      <p class="text-body-secondary mb-3">
+        Software Development MSc (Distinction) | MBA (Merit) |
+        Enterprise Systems Architect
+      </p>
+
+      <div class="d-flex flex-wrap gap-3 small">
+
+        <span>
+          <i class="bi bi-geo-alt me-1"></i>
+          London, United Kingdom
+        </span>
+
+        <a href="mailto:BlueprintCoreDev@gmail.com">
+          <i class="bi bi-envelope me-1"></i>
+          Email
+        </a>
+
+        <a href="tel:+447351177357">
+          <i class="bi bi-telephone me-1"></i>
+          +44 735 1177 357
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="col-lg-3 text-lg-end">
+
+      <a href="http://research.allweb.uk/ae/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn btn-primary mb-2">
+
+        <i class="bi bi-journal-text me-2"></i>
+        Research Portal
+
+      </a>
+
+      <div>
+        <a href="#contact" class="btn btn-outline-secondary">
+          <i class="bi bi-person-lines-fill me-2"></i>
+          Contact
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<main class="container pb-5">
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section id="about" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">About</h2>
+
+  <p>
+    An experienced software development professional and systems
+    architect with more than 15 years of experience designing,
+    developing and managing enterprise software platforms for
+    higher education and institutional environments.
+  </p>
+
+  <p>
+    Holds an MSc in Software Development with Distinction,
+    an MBA with Merit, and postgraduate qualifications in
+    Medical Bioinformatics. Combines extensive practical
+    experience in enterprise architecture and software
+    engineering with interdisciplinary academic research.
+  </p>
+
+  <p>
+    Current research interests focus on the application of
+    Generative AI and Large Language Models in resilient
+    software systems, responsible AI governance, conversational
+    memory management, and the relationship between emerging
+    technologies and organisational transformation.
+  </p>
+
+  <p>
+    Interested in doctoral research opportunities exploring
+    Applied AI, intelligent software systems, and the development
+    of reliable, secure and human-centred digital technologies.
+  </p>
+
+</section>
+
+
+<!-- =====================================================
+     RESEARCH INTERESTS
+===================================================== -->
+
+<section id="interests" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">Research Interests</h2>
+
+  <div class="row g-3">
+
+    <div class="col-md-6 col-lg-4">
+      <div class="border rounded p-3 h-100">
+        <h3 class="h6 fw-bold">Applied Artificial Intelligence</h3>
+        <p class="small text-body-secondary mb-0">
+          Generative AI, LLMs, intelligent automation and
+          AI-assisted software engineering.
+        </p>
       </div>
     </div>
-  </nav>
 
-  <header class="hero" id="about">
-    <div class="container">
-      <article class="hero-card">
-        <h1>Ahmed Elsheikh</h1>
-        <p class="subtitle">Prospective PhD Researcher - Applied AI | Software Systems | Digital Transformation</p>
-        <ul class="contact-list" aria-label="Contact details">
-          <li><a href="mailto:BlueprintCoreDev@gmail.com">BlueprintCoreDev@gmail.com</a></li>
-          <li><a href="tel:+447351177357">+44 735 1177 357</a></li>
-          <li>London, UK - Full EU Mobility</li>
-        </ul>
-        <div class="icon-links" aria-label="Social links">
-          <span class="icon-link">
-            <span aria-hidden="true">⌘</span> GitHub
-          </span>
-          <span class="icon-link">
-            <span aria-hidden="true">in</span> LinkedIn
-          </span>
-          <a class="icon-link" href="#contact" aria-label="Jump to contact">
-            <span aria-hidden="true">✉</span> Contact
-          </a>
-        </div>
-      </article>
+    <div class="col-md-6 col-lg-4">
+      <div class="border rounded p-3 h-100">
+        <h3 class="h6 fw-bold">Resilient Software Systems</h3>
+        <p class="small text-body-secondary mb-0">
+          Self-healing architectures, runtime fault management,
+          automated repair and system reliability.
+        </p>
+      </div>
     </div>
-  </header>
 
-  <main class="container">
-    <section id="research-interests" aria-labelledby="research-interests-heading">
-      <article class="section-card">
-        <h2 id="research-interests-heading">Research Interests</h2>
-        <ul class="chip-list">
-          <li>Applied Artificial Intelligence</li>
-          <li>Software Engineering &amp; Education</li>
-          <li>Resilient &amp; Self-Healing Systems</li>
-          <li>Data-Intensive Systems</li>
-          <li>Applied Cybersecurity</li>
-          <li>Post-Quantum Security</li>
-          <li>AI for Resilient Systems</li>
-          <li>Digital Transformation</li>
-        </ul>
-      </article>
-    </section>
+    <div class="col-md-6 col-lg-4">
+      <div class="border rounded p-3 h-100">
+        <h3 class="h6 fw-bold">AI Governance & Security</h3>
+        <p class="small text-body-secondary mb-0">
+          Responsible AI deployment, software security,
+          risk management and human oversight.
+        </p>
+      </div>
+    </div>
 
-    <section id="education" aria-labelledby="education-heading">
-      <article class="section-card">
-        <h2 id="education-heading">Education &amp; Quantitative Training</h2>
+    <div class="col-md-6 col-lg-4">
+      <div class="border rounded p-3 h-100">
+        <h3 class="h6 fw-bold">Software Engineering</h3>
+        <p class="small text-body-secondary mb-0">
+          Software architecture, enterprise platforms,
+          modular engineering and scalable systems.
+        </p>
+      </div>
+    </div>
 
-        <details open>
-          <summary>MSc Software Development (Distinction) - Coventry University, UK</summary>
-          <p><strong>Key Modules:</strong> Software Architecture • Advanced Development &amp; Frameworks • Modern Web Technologies • Secure Design • Big Data Intensive Systems • Mobile Platforms &amp; Applications</p>
-          <div class="card" style="margin-top: 0.8rem;">
-            <h3>MSc Project - Gen-AI Self-Healing Web Application</h3>
-            <ul class="item-list">
-              <li>Designed an AI-driven system for real-time fault detection and automatic recovery</li>
-              <li>Integrated Generative AI, logging, and system monitoring</li>
-              <li><strong>Tech:</strong> Node.js, Express, Gemini AI, Local LLMs, APIs</li>
-            </ul>
-          </div>
-        </details>
+    <div class="col-md-6 col-lg-4">
+      <div class="border rounded p-3 h-100">
+        <h3 class="h6 fw-bold">Healthcare IoT</h3>
+        <p class="small text-body-secondary mb-0">
+          Wearable technologies, digital healthcare,
+          health information systems and technology adoption.
+        </p>
+      </div>
+    </div>
 
-        <details>
-          <summary>Master of Business Administration MBA (Merit) - German University in Cairo, Egypt</summary>
-          <p><strong>Key Modules:</strong> Research Methodology • Information Management • IS Project Management • Business Intelligence • International Business • Marketing Strategy • Supply Chain Management</p>
-          <p><strong>Thesis:</strong> Acceptance Factors of Wearable IoT Devices in Healthcare</p>
-        </details>
+    <div class="col-md-6 col-lg-4">
+      <div class="border rounded p-3 h-100">
+        <h3 class="h6 fw-bold">Digital Transformation</h3>
+        <p class="small text-body-secondary mb-0">
+          Enterprise information systems, organisational
+          innovation and technology adoption.
+        </p>
+      </div>
+    </div>
 
-        <details>
-          <summary>Postgraduate Diploma, Medical Bioinformatics (Distinction) - Helwan University, Egypt</summary>
-          <p><strong>Key modules:</strong> Bio &amp; Applied Statistics • Systems Analysis &amp; Design • Medical Decision Support Systems • Databases • Medical &amp; Bioinformatics • Modelling &amp; Simulation • Biomedical Internet Applications • Research Project</p>
-        </details>
+  </div>
 
-        <details>
-          <summary>MSc Pre-Master Courses, Medical Bioinformatics (Pre-Master) - Helwan University, Egypt</summary>
-          <p><strong>Key modules:</strong> Research Methods • Information Security • Medical Informatics • Electronic Health Records • Data Warehousing • Bioinformatics • Bio &amp; Applied Statistics • Health Information Systems</p>
-        </details>
+</section>
 
-        <details>
-          <summary>BCom Finance (Honours) - Ain Shams University, Egypt</summary>
-          <p><strong>Key modules:</strong> Business Management • Accounting • Taxation • Law • Information Systems</p>
-        </details>
-      </article>
-    </section>
 
-    <section id="experience" aria-labelledby="experience-heading">
-      <article class="section-card">
-        <h2 id="experience-heading">Professional &amp; Research Experience</h2>
+<!-- =====================================================
+     EDUCATION
+===================================================== -->
 
-        <details open>
-          <summary>Head of Software Development / Systems Architect - German University in Cairo and Berlin (15+ Years)</summary>
-          <ul class="item-list">
-            <li>Designed and implemented large-scale enterprise and university systems</li>
-            <li>Built integrated platforms covering: HR, Payroll, Finance, Inventory, Maintenance; Warehouse &amp; Logistics; Transport &amp; Bus Reservation Systems; Student Records, Grades, Registration &amp; Reporting</li>
-            <li>Led full SDLC: requirements, architecture, development, deployment, maintenance</li>
-            <li>Delivered secure, scalable, data-driven systems used by thousands of users</li>
-          </ul>
-        </details>
+<section id="education" class="py-4 border-top">
 
-        <details>
-          <summary>Academic &amp; Teaching Engagement</summary>
-          <ul class="item-list">
-            <li>Student Mentor (Vygo) - Online academic and technical mentoring</li>
-            <li>Course Representative - Coventry University</li>
-            <li>Delivered software and programming courses to students and professionals</li>
-            <li>Supported peer learning, feedback loops, and curriculum communication</li>
-          </ul>
-        </details>
-      </article>
-    </section>
+  <h2 class="h3 fw-bold mb-3">Education & Academic Qualifications</h2>
 
-    <section id="skills" aria-labelledby="skills-heading">
-      <article class="section-card">
-        <h2 id="skills-heading">Technical Skills</h2>
-        <div class="skill-grid">
-          <div class="skill">
-            <div class="skill-head"><span>Programming &amp; Systems</span><span>92%</span></div>
-            <div class="bar"><span data-level="92"></span></div>
-            <p>JavaScript - Node.js - Express - Web APIs • Database Systems - Data Pipelines - System Integration</p>
-          </div>
+  <div class="mb-4">
 
-          <div class="skill">
-            <div class="skill-head"><span>AI &amp; Data</span><span>90%</span></div>
-            <div class="bar"><span data-level="90"></span></div>
-            <p>Applied AI - Generative AI - LLM Integration • Data-Intensive Systems - Logging &amp; Monitoring • AI for Fault Detection &amp; System Resilience</p>
-          </div>
+    <h3 class="h5 fw-bold">
+      MSc Software Development — Distinction
+    </h3>
 
-          <div class="skill">
-            <div class="skill-head"><span>Security &amp; Architecture</span><span>89%</span></div>
-            <div class="bar"><span data-level="89"></span></div>
-            <p>Secure Software Design • System Architecture - Modular &amp; Scalable Systems</p>
-          </div>
+    <p class="text-body-secondary mb-2">
+      Coventry University, United Kingdom
+    </p>
 
-          <div class="skill">
-            <div class="skill-head"><span>Cloud &amp; Dev</span><span>84%</span></div>
-            <div class="bar"><span data-level="84"></span></div>
-            <p>Cloud-based deployments • Version control - CI/CD concepts</p>
-          </div>
-        </div>
-      </article>
-    </section>
+    <p class="mb-2">
+      <strong>Key Modules:</strong>
+      Software Architecture, Advanced Development & Frameworks,
+      Modern Web Technologies, Secure Design,
+      Big Data Intensive Systems, Mobile Platforms & Applications.
+    </p>
 
-    <section id="projects" aria-labelledby="projects-heading">
-      <article class="section-card">
-        <h2 id="projects-heading">Projects</h2>
-        <div class="cards">
-          <article class="card span-6" tabindex="0">
-            <small>Applied AI Systems</small>
-            <h3>Gen-AI Self-Healing Web Application</h3>
-            <p>AI-driven architecture for real-time fault detection, automatic recovery, and monitored reliability.</p>
-          </article>
-          <article class="card span-6" tabindex="0">
-            <small>Enterprise Software Platforms</small>
-            <h3>Integrated Institutional Systems</h3>
-            <p>Platforms for university and enterprise operations: HR, Finance, Logistics, and student information ecosystems.</p>
-          </article>
-          <article class="card" tabindex="0">
-            <small>Digital Transformation</small>
-            <h3>Secure, Scalable Data-Driven Solutions</h3>
-            <p>Long-term architecture leadership delivering robust systems for thousands of users across academic and operational domains.</p>
-          </article>
-        </div>
-      </article>
-    </section>
+    <p class="mb-0">
+      <strong>Research Project:</strong>
+      Runtime Error Resilience and Generative AI in Event-Driven Web Systems.
+    </p>
 
-    <section id="research" aria-labelledby="research-heading">
-      <article class="section-card">
-        <h2 id="research-heading">Research</h2>
-        <ul class="item-list">
-          <li>Research design - Literature review - Academic writing</li>
-          <li>Quantitative &amp; qualitative analysis</li>
-          <li>Thesis: Acceptance Factors of Wearable IoT Devices in Healthcare</li>
-        </ul>
-      </article>
-    </section>
+  </div>
 
-    <section id="volunteering" aria-labelledby="volunteering-heading">
-      <article class="section-card">
-        <h2 id="volunteering-heading">Service &amp; Volunteering</h2>
-        <div class="cards">
-          <article class="card span-6" tabindex="0">
-            <h3>FoodCycle</h3>
-            <p>Kitchen &amp; Community Support</p>
-          </article>
-          <article class="card span-6" tabindex="0">
-            <h3>Resala Charity (Egypt)</h3>
-            <p>Community projects, infrastructure support</p>
-          </article>
-          <article class="card" tabindex="0">
-            <h3>LHA London Hotels</h3>
-            <p>Operational support (UK experience)</p>
-          </article>
-        </div>
-      </article>
-    </section>
+  <hr>
 
-    <section id="languages" aria-labelledby="languages-heading">
-      <article class="section-card">
-        <h2 id="languages-heading">Languages</h2>
-        <ul class="item-list">
-          <li>English (Fluent)</li>
-          <li>Arabic (Native)</li>
-          <li>German (Beginner)</li>
-          <li>Willing to reach B1/B2 in local EU language</li>
-        </ul>
-      </article>
-    </section>
+  <div class="mb-4">
 
-    <section id="contact" aria-labelledby="contact-heading">
-      <article class="section-card">
-        <h2 id="contact-heading">Contact</h2>
-        <p>For collaborations, research opportunities, and PhD discussions, feel free to get in touch.</p>
-        <div class="contact-actions">
-          <a class="btn primary" href="mailto:BlueprintCoreDev@gmail.com">Email Ahmed</a>
-          <a class="btn" href="tel:+447351177357">Call +44 735 1177 357</a>
-          <a class="btn" href="#about">Back to Top</a>
-          <a class="btn" href="mailto:BlueprintCoreDev@gmail.com?subject=CV%20Request%20-%20Ahmed%20Elsheikh" aria-label="Request downloadable CV">Request Downloadable CV</a>
-        </div>
-        <p><strong>References:</strong> Available upon request</p>
-      </article>
-    </section>
-  </main>
+    <h3 class="h5 fw-bold">
+      Master of Business Administration (MBA) — Merit
+    </h3>
 
-  <footer>
-    © <span id="year"></span> Ahmed Elsheikh — Prospective PhD Researcher Profile
-  </footer>
+    <p class="text-body-secondary mb-2">
+      German University in Cairo, Egypt
+    </p>
 
-  <script>
-    (function () {
-      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const root = document.documentElement;
-      const themeToggle = document.getElementById("themeToggle");
-      const savedTheme = localStorage.getItem("theme");
-      const year = document.getElementById("year");
-      const bars = document.querySelectorAll(".bar > span[data-level]");
-      const anchors = document.querySelectorAll('.nav-links a[href^="#"], a.btn[href^="#"]');
+    <p class="mb-2">
+      <strong>Key Modules:</strong>
+      Research Methodology, Information Management,
+      IS Project Management, Business Intelligence,
+      International Business, Marketing Strategy,
+      Supply Chain Management.
+    </p>
 
-      year.textContent = new Date().getFullYear();
+    <p class="mb-0">
+      <strong>Thesis:</strong>
+      Acceptance Factors of Wearable IoT Devices in Healthcare.
+    </p>
 
-      function applyTheme(theme) {
-        if (theme === "dark") {
-          root.setAttribute("data-theme", "dark");
-          themeToggle.textContent = "☀";
-        } else {
-          root.removeAttribute("data-theme");
-          themeToggle.textContent = "🌙";
+  </div>
+
+  <hr>
+
+  <div class="mb-4">
+
+    <h3 class="h5 fw-bold">
+      Postgraduate Diploma in Medical Bioinformatics — Distinction
+    </h3>
+
+    <p class="text-body-secondary mb-2">
+      Helwan University, Egypt
+    </p>
+
+    <p>
+      Bio & Applied Statistics, Systems Analysis & Design,
+      Medical Decision Support Systems, Databases,
+      Medical & Bioinformatics, Modelling & Simulation,
+      Biomedical Internet Applications and Research Project.
+    </p>
+
+  </div>
+
+  <hr>
+
+  <div class="mb-4">
+
+    <h3 class="h5 fw-bold">
+      MSc Pre-Master Courses — Medical Bioinformatics
+    </h3>
+
+    <p class="text-body-secondary mb-2">
+      Helwan University, Egypt
+    </p>
+
+    <p>
+      Research Methods, Information Security,
+      Medical Informatics, Electronic Health Records,
+      Data Warehousing, Bioinformatics,
+      Applied Statistics and Health Information Systems.
+    </p>
+
+  </div>
+
+  <hr>
+
+  <div>
+
+    <h3 class="h5 fw-bold">
+      Bachelor of Commerce (BCom) — Finance (Honours)
+    </h3>
+
+    <p class="text-body-secondary mb-2">
+      Ain Shams University, Egypt
+    </p>
+
+    <p>
+      Business Management, Accounting, Taxation,
+      Law and Information Systems.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     PROFESSIONAL EXPERIENCE
+===================================================== -->
+
+<section id="experience" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">Professional Experience</h2>
+
+  <div class="mb-4">
+
+    <h3 class="h5 fw-bold">
+      Head of Software Development / Systems Architect
+    </h3>
+
+    <p class="text-body-secondary mb-2">
+      German University in Cairo and Berlin | 15+ Years
+    </p>
+
+    <ul>
+      <li>
+        Designed and implemented large-scale enterprise
+        and university management systems.
+      </li>
+
+      <li>
+        Developed integrated platforms covering HR,
+        Payroll, Finance, Inventory, Maintenance,
+        Warehouse and Logistics.
+      </li>
+
+      <li>
+        Engineered student information systems covering
+        student records, registration, grading,
+        scheduling and reporting.
+      </li>
+
+      <li>
+        Integrated transportation, maintenance
+        operations and bus reservation systems.
+      </li>
+
+      <li>
+        Led the software development lifecycle,
+        including requirements analysis, architecture,
+        development, deployment and maintenance.
+      </li>
+
+      <li>
+        Delivered secure, scalable and data-driven
+        enterprise platforms serving thousands of users.
+      </li>
+
+    </ul>
+
+  </div>
+
+  <hr>
+
+  <div>
+
+    <h3 class="h5 fw-bold">Academic & Teaching Engagement</h3>
+
+    <ul>
+      <li>
+        Student Mentor — Vygo, providing online academic
+        and technical mentoring.
+      </li>
+
+      <li>
+        Course Representative — Coventry University.
+      </li>
+
+      <li>
+        Delivered software development and programming
+        courses to students and professionals.
+      </li>
+
+      <li>
+        Supported peer learning, feedback and
+        academic communication.
+      </li>
+
+    </ul>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     RESEARCH PAPERS & SOFTWARE PROJECTS
+===================================================== -->
+
+<section id="research" class="py-4 border-top">
+
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+
+    <div>
+      <h2 class="h3 fw-bold mb-1">
+        Research Papers & Software Projects
+      </h2>
+
+      <p class="text-body-secondary mb-0">
+        Research contributions and software engineering work
+        across artificial intelligence, enterprise systems
+        and healthcare technologies.
+      </p>
+    </div>
+
+    <a href="http://research.allweb.uk/ae/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm">
+
+      <i class="bi bi-journal-richtext me-1"></i>
+      Full Research Portal
+
+    </a>
+
+  </div>
+
+
+  <!-- MSc PROJECT -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+
+      <span class="badge text-bg-primary">MSc Project</span>
+
+      <span class="small text-body-secondary">
+        Applied Artificial Intelligence
+      </span>
+
+    </div>
+
+    <h3 class="h5 fw-bold">
+      Runtime Error Resilience and Generative AI in Event-Driven Web Systems
+    </h3>
+
+    <p>
+      Designed a next-generation self-healing web architecture
+      utilizing Generative AI for real-time error detection
+      and automated application recovery. The system bridges
+      application telemetry with intelligent language model
+      reasoning to maintain uninterrupted production uptime.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>Real-time automated error log interception and analysis.</li>
+      <li>AI-driven diagnostic reasoning to identify root stack faults.</li>
+      <li>Automated patch formulation and corrective deployment actions.</li>
+      <li>Built with Node.js, Express, Gemini AI and Local LLMs.</li>
+    </ul>
+
+    <a href="https://doi.org/10.5281/zenodo.24899382"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm mt-2">
+
+      <i class="bi bi-file-earmark-text me-1"></i>
+      View Project Documentation
+
+    </a>
+
+  </article>
+
+
+  <!-- PAPER 1 -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="mb-2">
+      <span class="badge text-bg-secondary">Research Paper</span>
+    </div>
+
+    <h3 class="h5 fw-bold">
+      Beyond AI Automation: Strategies for Retaining Employees in the Age of Artificial Intelligence
+    </h3>
+
+    <p>
+      Investigates how organisations can balance AI-driven
+      productivity with workforce retention. Evaluates employee
+      upskilling, human-AI job redesign, productivity gain-sharing,
+      reduced working hours and government incentives, introducing
+      an integrated framework for sustainable workforce
+      transformation and business competitiveness.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>
+        Examines the impact of AI automation on employment,
+        organisational knowledge and workforce resilience.
+      </li>
+
+      <li>
+        Evaluates five employee retention strategies through
+        feasibility, costs, benefits and limitations.
+      </li>
+
+      <li>
+        Explores AI upskilling, human-AI collaboration,
+        productivity dividends and reduced working hours.
+      </li>
+
+      <li>
+        Introduces an Integrated AI Retention and Competitiveness
+        Framework for sustainable workforce transformation.
+      </li>
+    </ul>
+
+    <a href="https://doi.org/10.5281/zenodo.24850583"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm mt-2">
+
+      <i class="bi bi-file-earmark-text me-1"></i>
+      Read Research Paper
+
+    </a>
+
+  </article>
+
+
+  <!-- PAPER 2 -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="mb-2">
+      <span class="badge text-bg-secondary">Research Paper</span>
+    </div>
+
+    <h3 class="h5 fw-bold">
+      A Lightweight Risk-Based Governance Checklist for Generative AI Self-Healing Web Applications
+    </h3>
+
+    <p>
+      Introduces a Lightweight Risk-Based Governance Checklist
+      (LRGC) for controlling AI-generated software repairs in
+      self-healing web applications. Translates established
+      AI risk and security principles into practical execution
+      controls, ensuring human authorization, security
+      validation and responsible automated deployment.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>
+        Develops a ten-control governance checklist with
+        three qualitative risk tiers and four authorization rules.
+      </li>
+
+      <li>
+        Integrates security, data protection and verification
+        safeguards into AI-driven repair workflows.
+      </li>
+
+      <li>
+        Establishes human-in-the-loop authorization and automated
+        deployment restrictions for high-risk patches.
+      </li>
+
+      <li>
+        Evaluates governance decisions through five representative
+        web application defect scenarios.
+      </li>
+    </ul>
+
+    <a href="https://doi.org/10.5281/zenodo.24898602"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm mt-2">
+
+      <i class="bi bi-file-earmark-text me-1"></i>
+      Read Research Paper
+
+    </a>
+
+  </article>
+
+
+  <!-- PAPER 3 -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="mb-2">
+      <span class="badge text-bg-secondary">Research Paper</span>
+    </div>
+
+    <h3 class="h5 fw-bold">
+      RESCUEAI: A Zero-Dependency, User-Controlled Prompt Workflow for Conversational Alignment, Memory Optimization, and Context Recovery
+    </h3>
+
+    <p>
+      Introduces RESCUEAI, a user-controlled, zero-dependency
+      workflow for improving conversational alignment,
+      optimizing AI memory and recovering context across LLM
+      sessions. Uses structured Markdown memory and three
+      dedicated commands to manage objectives, prevent context
+      drift, preserve confirmed requirements and support
+      reliable information recovery.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>
+        Develops a zero-dependency conversational memory
+        workflow using a structured 12-section Markdown file.
+      </li>
+
+      <li>
+        Introduces three commands for conversational alignment,
+        memory optimization and context recovery.
+      </li>
+
+      <li>
+        Implements objective tracking, context drift detection,
+        evidence classification and explicit user approval controls.
+      </li>
+
+      <li>
+        Evaluates three experimental scenarios demonstrating
+        exploratory memory optimization and context management.
+      </li>
+    </ul>
+
+    <a href="https://doi.org/10.5281/zenodo.24899027"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm mt-2">
+
+      <i class="bi bi-file-earmark-text me-1"></i>
+      Read Research Paper
+
+    </a>
+
+  </article>
+
+
+  <!-- PAPER 4 -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="mb-2">
+      <span class="badge text-bg-secondary">Research Paper</span>
+    </div>
+
+    <h3 class="h5 fw-bold">
+      Beyond Manuscript Writing: A Comparative Analysis of Generative AI Disclosure Policies of Four Major Publishers and Their Application to Computer Science Journals
+    </h3>
+
+    <p>
+      Examines Generative AI disclosure policies across ACM,
+      IEEE, Elsevier and Springer Nature, assessing their
+      applicability to computer science journals. Identifies
+      gaps between manuscript disclosure requirements and
+      AI-assisted computational research practices, proposing
+      a lifecycle-aware reporting framework to strengthen
+      transparency, accountability and reproducibility.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>
+        Compares Generative AI disclosure policies across
+        four major academic publishing houses.
+      </li>
+
+      <li>
+        Evaluates ten computer science journals across
+        five research governance dimensions.
+      </li>
+
+      <li>
+        Identifies disclosure gaps involving AI-assisted
+        code, datasets and computational workflows.
+      </li>
+
+      <li>
+        Proposes a lifecycle-aware reporting framework for
+        research transparency and computational reproducibility.
+      </li>
+    </ul>
+
+    <a href="https://doi.org/10.5281/zenodo.24908349"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm mt-2">
+
+      <i class="bi bi-file-earmark-text me-1"></i>
+      Read Research Paper
+
+    </a>
+
+  </article>
+
+
+  <!-- PAPER 5 -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="mb-2">
+      <span class="badge text-bg-secondary">MBA IT Thesis</span>
+    </div>
+
+    <h3 class="h5 fw-bold">
+      Wearable Internet-of-Things Technology in Healthcare: An Overview of Applications, Adoption Literature, and the Egyptian Market Context
+    </h3>
+
+    <p>
+      Explores the development and healthcare applications
+      of wearable Internet-of-Things technology, examining
+      continuous health monitoring, technology adoption
+      frameworks and market developments in Egypt. Highlights
+      biometric accuracy, data governance, clinical
+      interoperability and user engagement as critical
+      factors shaping wearable technology integration into
+      modern healthcare.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>
+        Examines wearable IoT technologies and their
+        applications in continuous healthcare monitoring.
+      </li>
+
+      <li>
+        Introduces TAM, TAM2 and UTAUT frameworks
+        for understanding technology adoption.
+      </li>
+
+      <li>
+        Documents historical wearable device market
+        estimates in Egypt as of 2019.
+      </li>
+
+      <li>
+        Explores biometric accuracy, data privacy,
+        clinical interoperability and user engagement challenges.
+      </li>
+    </ul>
+
+    <a href="https://doi.org/10.5281/zenodo.24899466"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-primary btn-sm mt-2">
+
+      <i class="bi bi-file-earmark-text me-1"></i>
+      Read Research Paper
+
+    </a>
+
+  </article>
+
+
+  <!-- SOFTWARE PROJECT: ENTERPRISE SYSTEMS -->
+
+  <article class="border rounded p-3 p-md-4 mb-3">
+
+    <div class="mb-2">
+      <span class="badge text-bg-primary">Professional Work</span>
+    </div>
+
+    <h3 class="h5 fw-bold">
+      Enterprise University Management Systems
+    </h3>
+
+    <p>
+      Architected and engineered secure, highly scalable
+      enterprise production platforms designed to manage
+      complex administrative workflows for large academic
+      institutions. The platform unifies critical operational
+      pillars into a high-performance web ecosystem.
+    </p>
+
+    <h4 class="h6 fw-bold mt-3">Key Features & Main Points</h4>
+
+    <ul>
+      <li>
+        Comprehensive HR, Finance and Warehouse tracking modules.
+      </li>
+
+      <li>
+        Advanced student records management, grading
+        and scheduling engines.
+      </li>
+
+      <li>
+        Integrated maintenance operations, transportation
+        and bus reservation systems.
+      </li>
+
+      <li>
+        Role-based access control, audit logging
+        and high-availability architecture.
+      </li>
+    </ul>
+
+  </article>
+
+
+  <div class="text-center pt-3">
+
+    <p class="text-body-secondary">
+      Explore additional research information and publications
+      through the dedicated research portal.
+    </p>
+
+    <a href="http://research.allweb.uk/ae/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-primary">
+
+      <i class="bi bi-box-arrow-up-right me-2"></i>
+      Visit Research & Publications Portal
+
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     TECHNICAL SKILLS
+===================================================== -->
+
+<section id="skills" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">Technical Skills</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-6">
+
+      <h3 class="h6 fw-bold">
+        Programming & Software Development
+      </h3>
+
+      <p>
+        JavaScript, Node.js, Express, Web APIs,
+        Database Systems, Data Pipelines and System Integration.
+      </p>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <h3 class="h6 fw-bold">Artificial Intelligence & Data</h3>
+
+      <p>
+        Applied AI, Generative AI, LLM Integration,
+        Gemini AI, Local LLMs, Logging, Monitoring,
+        Fault Detection and System Resilience.
+      </p>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <h3 class="h6 fw-bold">Security & Software Architecture</h3>
+
+      <p>
+        Secure Software Design, Enterprise Architecture,
+        Modular Systems, Scalable Applications,
+        Access Control and System Integration.
+      </p>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <h3 class="h6 fw-bold">Cloud & Development Practices</h3>
+
+      <p>
+        Cloud-Based Deployments, Version Control,
+        CI/CD Concepts and Production System Maintenance.
+      </p>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <h3 class="h6 fw-bold">Research & Analytical Methods</h3>
+
+      <p>
+        Research Design, Literature Reviews,
+        Quantitative and Qualitative Analysis,
+        Academic Writing and Thematic Synthesis.
+      </p>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <h3 class="h6 fw-bold">Enterprise Information Systems</h3>
+
+      <p>
+        HR, Finance, Payroll, Inventory, Logistics,
+        Student Information Systems and Institutional Platforms.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     ACADEMIC ENGAGEMENT & VOLUNTEERING
+===================================================== -->
+
+<section id="service" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">
+    Academic Engagement & Community Service
+  </h2>
+
+  <div class="mb-4">
+
+    <h3 class="h5 fw-bold">Academic Engagement</h3>
+
+    <ul>
+      <li>
+        Student Mentor — Vygo, providing online academic
+        and technical mentoring.
+      </li>
+
+      <li>
+        Course Representative — Coventry University.
+      </li>
+
+      <li>
+        Software and programming instruction for
+        students and professionals.
+      </li>
+
+    </ul>
+
+  </div>
+
+  <hr>
+
+  <div>
+
+    <h3 class="h5 fw-bold">Community Service & Volunteering</h3>
+
+    <ul>
+      <li>
+        FoodCycle — Kitchen and Community Support.
+      </li>
+
+      <li>
+        Resala Charity, Egypt — Community projects
+        and infrastructure support.
+      </li>
+
+      <li>
+        LHA London Hotels — Operational Support.
+      </li>
+
+    </ul>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     LANGUAGES
+===================================================== -->
+
+<section id="languages" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">Languages</h2>
+
+  <div class="row">
+
+    <div class="col-sm-6 col-lg-3 mb-2">
+      <strong>English</strong>
+      <div class="text-body-secondary small">Fluent</div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3 mb-2">
+      <strong>Arabic</strong>
+      <div class="text-body-secondary small">Native</div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3 mb-2">
+      <strong>German</strong>
+      <div class="text-body-secondary small">Beginner</div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3 mb-2">
+      <strong>Additional Languages</strong>
+      <div class="text-body-secondary small">
+        Willing to reach B1/B2 in local EU language
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="contact" class="py-4 border-top">
+
+  <h2 class="h3 fw-bold mb-3">Contact & Research Collaboration</h2>
+
+  <p>
+    Open to academic collaborations, research opportunities,
+    doctoral discussions and professional engagements
+    in Applied AI, Software Engineering and Digital Transformation.
+  </p>
+
+  <div class="d-flex flex-wrap gap-2 mt-3">
+
+    <a href="mailto:BlueprintCoreDev@gmail.com"
+       class="btn btn-primary">
+
+      <i class="bi bi-envelope me-2"></i>
+      Email Ahmed
+
+    </a>
+
+    <a href="tel:+447351177357"
+       class="btn btn-outline-secondary">
+
+      <i class="bi bi-telephone me-2"></i>
+      Call
+
+    </a>
+
+    <a href="http://research.allweb.uk/ae/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline-secondary">
+
+      <i class="bi bi-journal-text me-2"></i>
+      Research Portal
+
+    </a>
+
+    <button type="button"
+            onclick="window.print()"
+            class="btn btn-outline-secondary">
+
+      <i class="bi bi-printer me-2"></i>
+      Print / Save PDF
+
+    </button>
+
+  </div>
+
+  <p class="text-body-secondary small mt-4">
+    References available upon request.
+  </p>
+
+</section>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="border-top py-4">
+
+  <div class="container text-center">
+
+    <p class="mb-1 fw-semibold">
+      Ahmed Elsheikh
+    </p>
+
+    <p class="small text-body-secondary mb-2">
+      Academic & Professional Profile
+      | Applied AI | Software Systems | Digital Transformation
+    </p>
+
+    <a href="http://research.allweb.uk/ae/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="small">
+
+      Research & Publications Portal
+
+    </a>
+
+    <p class="small text-body-secondary mt-3 mb-0">
+      &copy; <span id="currentYear"></span> Ahmed Elsheikh.
+      All rights reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+
+<!-- =====================================================
+     BOOTSTRAP JAVASCRIPT
+===================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+  // Current year
+  document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+
+  // Light / Dark Theme
+  const htmlElement = document.documentElement;
+  const themeToggle = document.getElementById("themeToggle");
+  const themeIcon = document.getElementById("themeIcon");
+
+  const savedTheme = localStorage.getItem("profile-theme");
+
+  if (savedTheme) {
+    htmlElement.setAttribute("data-bs-theme", savedTheme);
+  }
+
+  function updateThemeIcon() {
+
+    const currentTheme =
+      htmlElement.getAttribute("data-bs-theme");
+
+    if (currentTheme === "dark") {
+
+      themeIcon.className = "bi bi-sun";
+      themeToggle.setAttribute("aria-label", "Switch to light theme");
+
+    } else {
+
+      themeIcon.className = "bi bi-moon-stars";
+      themeToggle.setAttribute("aria-label", "Switch to dark theme");
+
+    }
+
+  }
+
+  updateThemeIcon();
+
+  themeToggle.addEventListener("click", function () {
+
+    const currentTheme =
+      htmlElement.getAttribute("data-bs-theme");
+
+    const newTheme =
+      currentTheme === "dark" ? "light" : "dark";
+
+    htmlElement.setAttribute("data-bs-theme", newTheme);
+
+    localStorage.setItem("profile-theme", newTheme);
+
+    updateThemeIcon();
+
+  });
+
+
+  // Close mobile navigation after selecting a section
+  document.querySelectorAll("#mainNavigation .nav-link")
+    .forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        const navigation =
+          document.getElementById("mainNavigation");
+
+        if (navigation.classList.contains("show")) {
+
+          bootstrap.Collapse.getOrCreateInstance(navigation)
+            .hide();
+
         }
-      }
 
-      applyTheme(savedTheme || "light");
-
-      themeToggle.addEventListener("click", function () {
-        const isDark = root.getAttribute("data-theme") === "dark";
-        const nextTheme = isDark ? "light" : "dark";
-        localStorage.setItem("theme", nextTheme);
-        applyTheme(nextTheme);
       });
 
-      anchors.forEach(function (anchor) {
-        anchor.addEventListener("click", function (e) {
-          const targetId = this.getAttribute("href");
-          if (!targetId.startsWith("#")) return;
-          const target = document.querySelector(targetId);
-          if (!target) return;
-          e.preventDefault();
-          target.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
-        });
-      });
+    });
 
-      if ("IntersectionObserver" in window) {
-        const observer = new IntersectionObserver(
-          function (entries, obs) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                const bar = entry.target;
-                const level = bar.getAttribute("data-level") || "0";
-                bar.style.width = level + "%";
-                obs.unobserve(bar);
-              }
-            });
-          },
-          { threshold: 0.35 }
-        );
+</script>
 
-        bars.forEach(function (bar) {
-          observer.observe(bar);
-        });
-      } else {
-        bars.forEach(function (bar) {
-          bar.style.width = (bar.getAttribute("data-level") || "0") + "%";
-        });
-      }
-    })();
-  </script>
 </body>
 </html>
